@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RocCut — Desarrollo Web & Full-Stack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="#" class="brand">~/roccut<span class="cursor">_</span></a>
+    <nav class="nav">
+      <a href="#proyectos">proyectos</a>
+      <a href="#trayectoria">trayectoria</a>
+      <a href="https://roccut.github.io/blog/">blog</a>
+      <a href="#contacto">contacto</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- HERO + SCRATCH CARD -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="tag">// FULL-STACK &amp; WEB DEVELOPER</p>
+        <h1>Geraldine Acevedo <span class="accent">(RocCut)</span></h1>
+        <p class="subtitle">
+          Construyo aplicaciones web ligeras, PWAs offline-first y backends robustos en Java &amp; Spring Boot.
+        </p>
+        <p class="stack">
+          Java / Spring Boot / Angular / JavaScript / HTML / CSS / SQL / Firebase / GitHub Pages
+        </p>
+        <div class="hero-actions">
+          <a href="#proyectos" class="btn primary">Ver proyectos</a>
+          <a href="https://roccut.github.io/blog/" class="btn secondary">Leer /blog →</a>
+        </div>
+      </div>
+
+      <div class="scratch-wrapper">
+        <div class="scratch-card" id="scratchCard">
+          <div class="scratch-secret">
+            <span class="secret-badge">STATUS: DISPONIBLE</span>
+            <p class="secret-title">Código limpio, offline-first y sin dependencias innecesarias.</p>
+            <a href="mailto:roccutdev@proton.me" class="secret-link">roccutdev@proton.me ↗</a>
+          </div>
+          <canvas id="scratchCanvas"></canvas>
+        </div>
+        <span class="scratch-hint">↑ raspá la tarjeta con el dedo o el cursor</span>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="section">
+      <div class="section-header">
+        <span class="section-num">01.</span>
+        <h2>Casos de estudio seleccionados</h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="card">
+          <div class="card-top">
+            <span class="num">01</span>
+            <a href="https://roccut.github.io/lectura-pdf" target="_blank" rel="noopener">live ↗</a>
+          </div>
+          <h3>lectura-pdf</h3>
+          <p>
+            Lector de documentos PDF 100 % offline en el navegador con síntesis de voz neuronal mediante WebAssembly.
+          </p>
+          <p class="card-stack">HTML / Pico CSS / JavaScript / Piper TTS WASM</p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="num">02</span>
+            <a href="https://roccut.github.io/cronograma/index.html" target="_blank" rel="noopener">live ↗</a>
+          </div>
+          <h3>Cronograma Universitario PWA</h3>
+          <p>
+            Aplicación web progresiva instalable para gestionar horarios y cursadas en tiempo real con sincronización en la nube.
+          </p>
+          <p class="card-stack">PWA / JavaScript / Firebase Firestore / CSS</p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="num">03</span>
+            <a href="https://roccut.github.io/mis-cuadernos-coloridos" target="_blank" rel="noopener">live ↗</a>
+          </div>
+          <h3>Mis Cuadernos Coloridos</h3>
+          <p>
+            Web app instalable enfocada en organización visual y apuntes digitales ligeros listos para móvil.
+          </p>
+          <p class="card-stack">HTML / CSS / JavaScript / Web Manifest</p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="num">04</span>
+            <a href="https://github.com/RocCut" target="_blank" rel="noopener">github ↗</a>
+          </div>
+          <h3>APIs &amp; Arquitectura Full-Stack</h3>
+          <p>
+            Desarrollo de servicios REST, persistencia relacional y frontends modulares orientados a rendimiento y escalabilidad.
+          </p>
+          <p class="card-stack">Java / Spring Boot / Hibernate / Angular / SQL</p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="num">05</span>
+            <a href="https://roccut.github.io/blog/" target="_blank" rel="noopener">live ↗</a>
+          </div>
+          <h3>Bitácora Técnica (/blog)</h3>
+          <p>
+            Publicación estática sobre desarrollo, herramientas y notas técnicas alojada en subruta con Jekyll.
+          </p>
+          <p class="card-stack">Jekyll / Liquid / YAML / GitHub Pages</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TRAYECTORIA -->
+    <section id="trayectoria" class="section">
+      <div class="section-header">
+        <span class="section-num">02.</span>
+        <h2>Formación &amp; recorrido técnico</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="year">2026</span>
+          <div class="timeline-content">
+            <h3>Ecosistema Web &amp; PWAs en Producción</h3>
+            <p>Despliegue de aplicaciones offline-first (lectura-pdf, Cronograma PWA, Mis Cuadernos Coloridos) y sitios estáticos en GitHub Pages y Netlify.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <span class="year">2024 — 2025</span>
+          <div class="timeline-content">
+            <h3>Oracle Next Education (ONE) + Alura &amp; Tecno 3F</h3>
+            <p>Especialización en desarrollo Full-Stack con Java, Spring Boot, Hibernate, APIs REST, bases de datos SQL, JavaScript, HTML y CSS.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <span class="year">Datos</span>
+          <div class="timeline-content">
+            <h3>Formación en Big Data &amp; Estructuras</h3>
+            <p>Modelado de datos, consultas relacionales y procesamiento estructurado aplicado al desarrollo backend.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section contact">
+      <div class="section-header">
+        <span class="section-num">03.</span>
+        <h2>Contacto</h2>
+      </div>
+      <p>¿Tenés una propuesta o querés conversar sobre desarrollo web?</p>
+      <div class="contact-links">
+        <a href="mailto:roccutdev@proton.me" class="btn primary">roccutdev@proton.me</a>
+        <a href="https://github.com/RocCut" target="_blank" rel="noopener" class="btn secondary">GitHub @RocCut</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>~/roccut — Hecho con HTML, CSS &amp; JS puro</span>
+    <a href="https://roccut.github.io/blog/">/blog</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
